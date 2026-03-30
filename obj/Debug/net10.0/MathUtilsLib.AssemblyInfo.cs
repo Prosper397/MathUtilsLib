@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MathUtilsLib")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+884d488b64d205b3b4b5023f3c987f916d82013a")]
 [assembly: System.Reflection.AssemblyProductAttribute("MathUtilsLib")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MathUtilsLib")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
