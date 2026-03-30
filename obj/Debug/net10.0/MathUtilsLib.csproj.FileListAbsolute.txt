@@ -1,0 +1,14 @@
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.AssemblyInfoInputs.cache
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.AssemblyInfo.cs
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.csproj.CoreCompileInputs.cache
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\bin\Debug\net10.0\MathUtilsLib.exe
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\bin\Debug\net10.0\MathUtilsLib.deps.json
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\bin\Debug\net10.0\MathUtilsLib.runtimeconfig.json
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\bin\Debug\net10.0\MathUtilsLib.dll
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\bin\Debug\net10.0\MathUtilsLib.pdb
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.dll
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\refint\MathUtilsLib.dll
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.pdb
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\MathUtilsLib.genruntimeconfig.cache
+C:\Users\Prosper\OneDrive\Desktop\Biblio\MathUtilsLib\obj\Debug\net10.0\ref\MathUtilsLib.dll
